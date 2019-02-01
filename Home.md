@@ -12,3 +12,6 @@
 ## Core Feature
 -	ระบบแลกของ
 
+## Flow
+![Imgur](https://i.imgur.com/3zrZd3W.png)
+
