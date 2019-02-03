@@ -13,5 +13,5 @@
 -	ระบบแลกของ
 
 ## Flow
-![Imgur](https://i.imgur.com/3zrZd3W.png)
+![Imgur](https://i.imgur.com/TwHzGzp.png)
 
