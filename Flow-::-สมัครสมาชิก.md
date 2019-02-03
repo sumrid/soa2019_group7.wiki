@@ -1,7 +1,7 @@
 <br>
 
 ## Service Flow
-![](https://i.ibb.co/S5h9Z5W/c2.jpg)
+![](https://cdn.pbrd.co/images/HZsEQZB.jpg)
 
 
 ## UI Flow Sample
