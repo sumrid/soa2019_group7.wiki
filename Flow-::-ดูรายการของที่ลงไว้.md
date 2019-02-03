@@ -1,5 +1,6 @@
-<br/>
+ผู้ใช้ต้องลงทะเบียน และเข้าสู่ระบบแล้ว
 
+![chat](https://i.imgur.com/IMH8iKi.png)
 
 ## 1. กดที่เมนู ชื่อผู้ใช้งาน ของตัวเอง
 ![](https://i.ibb.co/Cs4SXkM/image.png)
