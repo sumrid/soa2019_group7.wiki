@@ -3,7 +3,7 @@
 ## Service Flow
 *ผู้ใช้ต้องลงทะเบียน และเข้าสู่ระบบแล้ว
 
-![](https://i.imgur.com/O3SpD0u.png)
+![](https://i.imgur.com/mvYUHZw.png)
 
 
 ## UI Flow Sample
