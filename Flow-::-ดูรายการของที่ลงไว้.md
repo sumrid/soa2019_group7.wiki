@@ -1,7 +1,7 @@
 ผู้ใช้ต้องลงทะเบียน และเข้าสู่ระบบแล้ว
 
 ## Service Flow
-![chat](https://i.imgur.com/IMH8iKi.png)
+![](https://i.imgur.com/GbjzdMr.png)
 
 ## UI Flow Sample
 ### 1. กดที่เมนู ชื่อผู้ใช้งาน ของตัวเอง
