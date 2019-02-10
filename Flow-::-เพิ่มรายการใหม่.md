@@ -3,7 +3,7 @@
 เพิ่มรายการใหม่ สามารถทำได้หลังจากเข้าสู่ระบบแล้วเท่านั้น
 <br/>
 ## Service Flow
-![Imgur](https://i.imgur.com/FOf1xWV.png)
+![Imgur](https://i.imgur.com/bCM0zrs.png)
 <br/>
 ## UI Flow Sample
 ### 1. กดที่เมนู "เพิ่มสิ่งของใหม่" จากหน้าจอ
