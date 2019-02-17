@@ -1,7 +1,13 @@
 <br>
 
 ## Service Flow
+- เพิ่ม
 ![](https://i.imgsafe.org/96/962e75eccf.jpeg)
+- แก้ไข
+![](https://i.imgsafe.org/96/96756b197f.jpeg)
+- ลบ
+![](https://i.imgsafe.org/96/966b6bdca8.jpeg)
+
 
 
 ## UI Sample
@@ -46,6 +52,21 @@ Response
 ```
 Response
 ทำรายการไม่สำเร็จ เกิดข้อผิดพลาด
+```
+***
+-    แก้ไขข้อมูลสินค้าในระบบ
+```POST /manager/product/:id/save```<br>
+
+**Result=OK<br>**
+
+```
+Response
+บันทึกข้อมูลเรียบร้อย
+```
+**Result=Fail<br>**
+```
+Response
+บันทึกไม่สำเร็จ เกิดข้อผิดพลาด
 ```
 
 ***
