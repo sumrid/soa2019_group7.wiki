@@ -8,7 +8,19 @@
 
 ## UI Flow Sample
 ### 1. 
-
 ### 2.
 ## 3.
+
+## Input and Output
+* ```GET /report```
+
+Output:<br>
+
+```
+[
+  
+]
+```
+## Service
+  * [Report Service](https://github.com/sumrid/soa2019_group7/wiki/Services#report-service)
 
