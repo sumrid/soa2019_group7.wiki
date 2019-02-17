@@ -3,7 +3,7 @@ _*สำหรับผู้จัดการเท่านั้น_
 ## Service Flow
 ![Imgur](https://i.imgur.com/oYeAtzf.png)
 
-## UI Flow Sample
+## UI Sample
 ![](https://i.imgsafe.org/96/96d1c093a5.png)
 
 ## Input and Output
