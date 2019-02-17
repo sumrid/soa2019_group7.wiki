@@ -1,15 +1,16 @@
 _*สำหรับผู้จัดการเท่านั้น_
 
 ## Service Flow
-![Imgur](https://i.imgur.com/B7piwdk.png)
+![Imgur](https://i.imgur.com/oYeAtzf.png)
 
 ## UI Flow Sample
 .....
 <br>
 <br>
+
 ## Input and Output
 ### เรียกดูรายชื่อพนักงานทั้งหมด<br>
-```GET / users```
+```GET /manage/employee```
 
 output:
 
@@ -35,7 +36,7 @@ output:
 ```
 
 ### เรียกดูข้อมูลแบบรายคน
-```GET /users/<id>```
+```GET /manage/employee/<id>```
 
 _ตัวอย่าง_  ```GET /users/6e204d75a4ad474c9b4b77bfcd74eb08```
 
@@ -52,7 +53,7 @@ output:<br>
 ```
 
 ### ลบข้อมูลพนักงาน
-```DELETE /users/<id>```
+```DELETE /manage/employee/<id>```
 
 
 ## Service
