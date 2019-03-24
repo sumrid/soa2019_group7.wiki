@@ -23,13 +23,13 @@ output:
     "products": [
         {"id" : 23,
         "name": "xxxxx",
-        "unit_price": 45.05,
+        "unit_price": 45.05},
         {"id" : 23,
         "name": "xxxxx",
-        "unit_price": 45.05,
+        "unit_price": 45.05},
         {"id" : 23,
         "name": "xxxxx",
-        "unit_price": 45.05,
+        "unit_price": 45.05}]
     "total_price": 135.15,
     "employee_name": "Karen Clark"
     }
