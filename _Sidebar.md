@@ -1,6 +1,7 @@
 **ระบบจัดการสินค้า POS**
 * [Home](https://github.com/sumrid/soa2019_group7/wiki)
 * [Services](https://github.com/sumrid/soa2019_group7/wiki/Services)
+* [API Document](https://github.com/sumrid/soa2019_group7/wiki/API-Document)
 
 **Feature**
 
