@@ -15,38 +15,46 @@
 
 ## Input and Output
 
--    ดึงข้อมูลสต็อกสินค้า
-```GET /manager/stocks```<br>
+### เพิ่มสต๊อก
+input: <br>
+เป็นการส่งค่าจากแบบฟอร์มเข้าไป
+**```POST /stocks```**
 
-**Result=OK<br>**
-
-```
-Response
-แสดงรายการสต็อกทั้งหมดบนหน้าจอ
-```
-**Result=Fail<br>**
-```
-Response
-พบข้อผิดพลาด หรือ ไม่พบข้อมูล
-```
-<br>
+### อัพเดทสต๊อก
+input: <br>
+เป็นการส่งค่าจากแบบฟอร์มเข้าไป
+**```PUT /stocks/{id}```**
 
 ***
+-    ลบสินค้าออกจากระบบ
+```DELETE /stocks/:id```<br>
 
--    เพิ่มรายการสต็อกใหม่
-```GET /manager/stocks```<br>
 
-**Result=OK<br>**
+-    ดึงข้อมูลสต็อกสินค้า
+```GET /stocks```<br>
 
+```java
+[
+    {
+        "id": 1,
+        "name": "Cake",
+        "date" : "2019-05-06",
+        "quantity": 150,
+        "price": 50,
+        "productId": 1
+    },
+    {
+        "id": 4,
+        "name": "Donut",
+        "date" : "2019-05-06",
+        "quantity": 100,
+        "price": 505,
+        "productId": 5
+    },
+]
 ```
-Response
-บันทึกข้อมูลเรียบร้อย
-```
-**Result=Fail<br>**
-```
-Response
-บันทึกข้อมูลไม่สำเร็จ เกิดข้อผิดพลาด
-```
+
+<br>
 
 ## Service
   * [Stock Service](https://github.com/sumrid/soa2019_group7/wiki/Services#stock-service)
