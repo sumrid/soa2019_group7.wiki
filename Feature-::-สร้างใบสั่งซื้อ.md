@@ -17,22 +17,20 @@ output:
 
 ```java
 [
-    {
-    "report_id": "eflskj34234kljsdkf3423sfa234f",
-    "report_number": 122,
-    "products": [
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05}]
-    "total_price": 135.15,
-    "employee_name": "Karen Clark"
-    }
+    	"productQuantities": [
+	{
+		"name" : "test1",
+		"quantity" : 5,
+		"price" : 4500,
+		"productId" : 1
+	}
+	],
+	"totalPrice" : 22500,
+	"companyName" : "Test",
+	"userName" : "Test",
+	"date" : "2019-05-06"
+	
+}
 ]
 ```
 
