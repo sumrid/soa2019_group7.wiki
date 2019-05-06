@@ -22,68 +22,60 @@
 
 ## Input and Output
 
--    ดึงข้อมูลรายการสินค้าทั้งหมดในระบบ
-```GET /manager/product```<br>
+### เพิ่มสินค้า
+input: <br>
+เป็นการส่งค่าจากแบบฟอร์มเข้าไป
+**```POST product/product/save```**
 
-**Result=OK<br>**
+### อัพเดทสินค้า
+input: <br>
+เป็นการส่งค่าจากแบบฟอร์มเข้าไป
+**```PUT /product/product/{id}```**
 
-```
-Response
-แสดงรายการสินค้าทั้งหมด
-```
-**Result=Fail<br>**
-```
-Response
-พบข้อผิดพลาด หรือ ไม่พบข้อมูล
-```
 
-***
+### ลบสินค้า
+```DELETE /product/product/{id}```<br>
 
--    เพิ่มรายการสินค้าใหม่ลงระบบ
-```POST /manager/product/add/save```<br>
 
-**Result=OK<br>**
+### ดีงข้อมูลสินค้าทั้งหมด
+```GET /product/product```<br>
 
+```java
+[
+    {
+        "id": 1,
+        "detail": "Dellicious",
+        "name" : "Cake",
+        "quantity": 150,
+        "price": 50,
+        "img": "xxx.com"
+    },
+    {
+        "id": 2,
+        "detail": "Very Dellicious",
+        "name" : "Icecream",
+        "quantity": 150,
+        "price": 50,
+        "img": "xxx.com"
+    },
+]
 ```
-Response
-เพิ่มสินค้าในระบบเรียบร้อย
-```
-**Result=Fail<br>**
-```
-Response
-ทำรายการไม่สำเร็จ เกิดข้อผิดพลาด
-```
-***
--    แก้ไขข้อมูลสินค้าในระบบ
-```POST /manager/product/:id/save```<br>
+### ดีงข้อมูลสินค้าที่ต้องการ
+```GET /product/product/{id}```<br>
 
-**Result=OK<br>**
-
+```java
+[
+    {
+        "id": 1,
+        "detail": "Dellicious",
+        "name" : "Cake",
+        "quantity": 150,
+        "price": 50,
+        "img": "xxx.com"
+    },
+]
 ```
-Response
-บันทึกข้อมูลเรียบร้อย
-```
-**Result=Fail<br>**
-```
-Response
-บันทึกไม่สำเร็จ เกิดข้อผิดพลาด
-```
-
-***
--    ลบสินค้าออกจากระบบ
-```DELETE /manager/product/:id```<br>
-
-**Result=OK<br>**
-
-```
-Response
-ลบข้อมูลเรียบร้อย
-```
-**Result=Fail<br>**
-```
-Response
-ลบไม่สำเร็จ เกิดข้อผิดพลาด
-```
+<br>
 
 ## Service
   * [Product Service](https://github.com/sumrid/soa2019_group7/wiki/Services#product-service)
