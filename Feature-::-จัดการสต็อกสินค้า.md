@@ -18,20 +18,20 @@
 ### เพิ่มสต๊อก
 input: <br>
 เป็นการส่งค่าจากแบบฟอร์มเข้าไป
-**```POST /stocks```**
+**```POST /stock/stocks```**
 
 ### อัพเดทสต๊อก
 input: <br>
 เป็นการส่งค่าจากแบบฟอร์มเข้าไป
-**```PUT /stocks/{id}```**
+**```PUT /stock/stocks/{id}```**
 
 
 ### ลบสต๊อก
-```DELETE /stocks/{id}```<br>
+```DELETE /stock/stocks/{id}```<br>
 
 
 ### ดีงข้อมูลสต๊อกทั้งหมด
-```GET /stocks```<br>
+```GET /stock/stocks```<br>
 
 ```java
 [
@@ -54,7 +54,7 @@ input: <br>
 ]
 ```
 ### ดีงข้อมูลสต๊อกที่ต้องการ
-```GET /stocks/{id}```<br>
+```GET /stock/stocks/{id}```<br>
 
 ```java
 [
