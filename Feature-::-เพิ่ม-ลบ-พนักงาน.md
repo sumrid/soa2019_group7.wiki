@@ -9,10 +9,17 @@ _*สำหรับผู้จัดการเท่านั้น_
 ## Input and Output
 ### เพิ่มพนักงาน
 เป็นการส่งค่าจากแบบฟอร์มเข้าไป
-**```POST /manage/employee```**
+**```POST /user/user```**
 
-### เรียกดูรายชื่อพนักงานทั้งหมด<br>
-* **```GET /manage/employee```**
+### ลบข้อมูลพนักงาน
+* **```DELETE /user/user/{username}```**
+
+
+### แก้ไขข้อมูลพนักงาน
+* **```PUT/user/user/{username}```**
+
+### เรียกดูรายชื่อพนักงานจาก username<br>
+* **```GET /user/user/{username}```**
 
 output:
 
@@ -26,36 +33,9 @@ output:
         "password": "123456"
         "role": "manager"
     },
-    {
-        "id": "f57a278c362d4aab863b66bcfa82fd6f",
-        "name": "Leanne Graham",
-        "username": "Bret",
-        "email": "Sincere@april.biz",
-        "password": "123456"
-        "role": "employee"
-    },
 ]
 ```
 
-### เรียกดูข้อมูลแบบรายคน
-* **```GET /manage/employee/<id>```**
-
-_ตัวอย่าง_  ```GET /users/6e204d75a4ad474c9b4b77bfcd74eb08```
-
-output:<br>
-```java
-{
-    "id": "6e204d75a4ad474c9b4b77bfcd74eb08",
-    "name": "Leanne gordon",
-    "username": "mynameLean",
-    "email": "extends@abstract.com",
-    "password": "123456"
-    "role": "employee"
-}
-```
-
-### ลบข้อมูลพนักงาน
-* **```DELETE /manage/employee/<id>```**
 
 
 ## Service
