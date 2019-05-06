@@ -23,7 +23,7 @@ output:
         "name": "Leanne Graham",
         "username": "Bret",
         "email": "Sincere@april.biz",
-        "address": "7/65 Bangkok 10170"
+        "password": "123456"
         "role": "manager"
     },
     {
@@ -31,7 +31,7 @@ output:
         "name": "Leanne Graham",
         "username": "Bret",
         "email": "Sincere@april.biz",
-        "address": "12/868 Bangkok 10170"
+        "password": "123456"
         "role": "employee"
     },
 ]
@@ -49,7 +49,7 @@ output:<br>
     "name": "Leanne gordon",
     "username": "mynameLean",
     "email": "extends@abstract.com",
-    "address": "48/445 Bangkok 10140"
+    "password": "123456"
     "role": "employee"
 }
 ```
