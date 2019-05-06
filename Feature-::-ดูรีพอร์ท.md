@@ -13,39 +13,24 @@ Output:<br>
 ```java
 [
   {
-    "report_id": "eflskj34234kljsdkf3423sfa234f",
-    "report_number": 6342,
-    "products": [
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186}]
+    "id": "eflskj34234kljsdkf3423sfa234f",
+    "date": "2019-05-04",
+    "bestSeller": "Candy",
+    "lowInventory": "Chocolate",
+    "income": 18000,
+    "profit": 10000
+    
   },
-  {
-    "report_id": "eflskj34234kljsdkf3423sfa234f",
-    "report_number": 6342,
-    "products": [
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186}]
-  }
+{
+    "id": "eflskj34234kljsdkf3423sfarty",
+    "date": "2019-05-04",
+    "bestSeller": "Chocolate",
+    "lowInventory": "Candy",
+    "income": 18000,
+    "profit": 10000
+    
+  },
+  
 ]
 ```
 * ```GET /reports/<id>```
@@ -54,22 +39,13 @@ Output:
 
 ```java
 {
-    "report_id": "eflskj34234kljsdkf3423sfa234f",
-    "report_number": 6342,
-    "date": "2019-02-17",
-    "products": [
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186},
-        {"id" : 23,
-        "name": "xxxxx",
-        "unit_price": 45.05,
-        "quantity_in_stock": 186}]
+    "id": "eflskj34234kljsdkf3423sfa234f",
+    "date": "2019-05-04",
+    "bestSeller": "Candy",
+    "lowInventory": "Chocolate",
+    "income": 18000,
+    "profit": 10000
+    
   }
 ```
 
