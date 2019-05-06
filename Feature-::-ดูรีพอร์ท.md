@@ -5,12 +5,6 @@
 
 ![Imgur](https://i.imgur.com/xFtU421.png)
 
-
-## UI Flow Sample
-### 1. 
-### 2.
-## 3.
-
 ## Input and Output
 * ```GET /reports```
 
