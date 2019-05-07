@@ -576,11 +576,9 @@ This can only be done by the logged in user.
 | ---- | ---- | ----------- | -------- |
 | id | integer (int) |  | No |
 | name | string |  | No |
-| date_in | string |  | No |
-| date_out | string |  | No |
+| date | Date|  | No |
 | quantity | integer (int) |  | No |
 | price | double |  | No |
-| status | string |  | No |
 | productId | integer (int) |  | No |
 
 #### Report
