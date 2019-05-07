@@ -576,7 +576,7 @@ This can only be done by the logged in user.
 | ---- | ---- | ----------- | -------- |
 | id | integer (int) |  | No |
 | name | string |  | No |
-| date | Date|  | No |
+| date | dateTime|  | No |
 | quantity | integer (int) |  | No |
 | price | double |  | No |
 | productId | integer (int) |  | No |
